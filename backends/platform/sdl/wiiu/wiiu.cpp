@@ -145,14 +145,17 @@ void OSystem_WiiU::setVirtualKeyboardText(const Common::U32String &text) {
 }
 
 Common::Path OSystem_WiiU::getDefaultConfigFileName() {
-	return Common::Path(kDataRoot).join("scummvm.ini");
+	// Eigene ini fuer den GX2-Bau (11.12.2026): Marcels scummvm.ini gehoert
+	// dem Original-ScummVM daneben und bleibt unberuehrt. Spielstaende teilen
+	// sich beide (saves/).
+	return Common::Path(kDataRoot).join("scummvm-gx2.ini");
 }
 
 Common::Path OSystem_WiiU::getDefaultLogFileName() {
 #ifdef WIIU_COMPAT_DIAGNOSTICS
 	return Common::Path(kDataRoot).join("scummvm-compat-diagnostic.log");
 #else
-	return Common::Path(kDataRoot).join("scummvm.log");
+	return Common::Path(kDataRoot).join("scummvm-gx2.log");
 #endif
 }
 

@@ -14,7 +14,7 @@ scummvm.rpx: $(EXECUTABLE) $(WIIU_ORDER_RPX)
 	mv $@.new $@
 
 ScummVM.wuhb: scummvm.rpx $(WIIU_ICON) $(srcdir)/backends/platform/sdl/wiiu/wiiu.mk
-	$(WIIU_WUHBTOOL) $< $@ --name="ScummVM" --short-name="ScummVM" --author="ScummVM Team" --icon="$(WIIU_ICON)"
+	$(WIIU_WUHBTOOL) $< $@ --name="ScummVM GX2" --short-name="ScummVM GX2" --author="ScummVM Team / GX2: retro-modern.net" --icon="$(WIIU_ICON)"
 
 # Staging contains no user configuration, savegames or games.
 wiiu_release: ScummVM.wuhb
