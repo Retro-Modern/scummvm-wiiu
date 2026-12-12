@@ -22,6 +22,6 @@
 #elif defined(WIIU_COMPATIBILITY_TEST)
 #define WIIU_PORT_VERSION "0.6.0 + compatibility test 20261009 (SCUMM v7/v8, MM/Xeen, SCI/SCI32)"
 #else
-#define WIIU_PORT_VERSION "0.9.0-gx2.3 (Grim/EMI GX2 renderer, retro-modern.net)"
+#define WIIU_PORT_VERSION "0.9.0-gx2.4 (Grim/EMI and Syberia GX2 renderer, retro-modern.net)"
 #endif
 #endif
